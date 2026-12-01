@@ -20,7 +20,7 @@
 
 ---
 
-- [v0](https://v0.app/dingeral)
+- [v0](https://v0.app/)
 - [Claude](https://claude.ai/new)
 - [Google Gemini](https://gemini.google.com/app)
 - [NotebookLM](https://notebooklm.google.com/)
