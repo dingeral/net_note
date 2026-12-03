@@ -15,6 +15,7 @@
 ---
 
 - [YouTube Music](https://music.youtube.com/)
+- [Gemini Notebook](https://notebook.google.com/)
 - [番茄钟](https://pomodoro.811812.xyz/)
 - [YesMusic](https://music.811812.xyz/)
 
