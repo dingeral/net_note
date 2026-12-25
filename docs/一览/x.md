@@ -21,7 +21,7 @@
 
 ---
 
-- [v0](https://v0.app/)
+- [v0](https://v0.app/dingerals-projects)
 - [Claude](https://claude.ai/new)
 - [Google Gemini](https://gemini.google.com/app)
 - [NotebookLM](https://notebooklm.google.com/)
