@@ -1,16 +1,11 @@
 # 找书
 
-- [安娜的档案 -Wikipedia](https://zh.wikipedia.org/wiki/%E5%AE%89%E5%A8%9C%E7%9A%84%E6%AA%94%E6%A1%88)
-  - <https://annas-archive.gl/>
-  - <https://annas-archive.pk/>
-  - <https://annas-archive.gd/>
-- [Z-Library - Wikipedia](https://en.wikipedia.org/wiki/Z-Library)
-  - <https://z-library.sk/>
-- [Library Genesis](https://libgen.is/)
+- [Open-Slum](https://t.co/ZfcB7DlE5E)：数字图书馆网站存活监测站
+- [Welib](https://welib.com/)：综合电子书与学术论文检索站
+- [Z-Library](https://z-library.sk)
+- [OceanofPDF](https://oceanofpdf.com/)：垂直偏向外文阅读的独立电子书站点，主打英文原版书籍与英文小说资源
 - [豆瓣](https://www.douban.com/)
-- [Hallowlib](https://bk.hallowlib.org/)
-- [TheFuture书籍搜索](https://ebooks.pages.dev/)
-- [鸠摩搜书](https://www.jiumodiary.com/)
+
 
 ## 推荐
 
@@ -36,3 +31,5 @@
 - [书籍知识库](https://book.zhishikoo.com/)
 - resilio sync：B2MLLPYY77HBCGR4RQJOVIWUVELWD4W2U
 - [FreeMbook](https://freembook.com/)：超星免费接口，最大的中文 PDF 库，1.7TB
+- [TheFuture书籍搜索](https://ebooks.pages.dev/)
+- [鸠摩搜书](https://www.jiumodiary.com/)
